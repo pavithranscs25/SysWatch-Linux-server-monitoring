@@ -1,0 +1,15 @@
+# SysWatch runtime logs
+/logs/*.log
+
+# Linux monitoring runtime state
+/server-monitor/state/
+/server-monitor/backups/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
